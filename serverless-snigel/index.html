@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snigelracet 🐌</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <h1>Snigelracet 🐌</h1>
+    
+    <div id="game-container">
+        <div id="track">
+            <div id="snail">🐌</div>
+            <div id="finish-line">🏁</div>
+        </div>
+    </div>
+
+    <button id="start-btn">Starta snigelrace!</button>
+
+    <div id="timer">Tid: 0.00s</div>
+
+    <h2>Topplista</h2>
+    <ul id="leaderboard"></ul>
+
+    <script>
+        // 🔥 VIKTIGT!
+        // Sätt din API Gateway URL här:
+        // Exempel: "https://abc123.execute-api.eu-west-1.amazonaws.com/prod"
+        const API_BASE_URL = "https://2wzflv67cf.execute-api.eu-west-1.amazonaws.com/prod";
+    </script>
+
+    <script src="game.js"></script>
+</body>
+</html>
